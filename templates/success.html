@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Payment Success - DevShop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-white font-display flex flex-col min-h-screen">
+    <header class="w-full border-b border-solid border-[#e7ebf3] dark:border-gray-800 bg-white dark:bg-[#151c2b]">
+        <div class="px-4 sm:px-10 py-3 mx-auto max-w-[1200px] flex items-center justify-between">
+            <div class="flex items-center gap-4 text-[#0d121b] dark:text-white">
+                <div class="size-8 flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-3xl">terminal</span>
+                </div>
+                <h2 class="text-lg font-bold leading-tight tracking-tight">DevShop</h2>
+            </div>
+            <button
+                class="hidden sm:flex items-center justify-center rounded-lg h-9 px-4 bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800 text-sm font-medium transition-colors">
+                My Account
+            </button>
+        </div>
+    </header>
+    <main class="flex-1 flex flex-col items-center justify-center px-4 py-10 w-full">
+        <div class="w-full max-w-md">
+            <div
+                class="flex flex-col items-center rounded-xl shadow-[0_4px_24px_rgba(0,0,0,0.06)] bg-white dark:bg-[#1a2230] overflow-hidden border border-[#e7ebf3] dark:border-gray-700 p-8 sm:p-12 text-center">
+                <div class="relative mb-6">
+                    <div
+                        class="size-20 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center animate-pulse">
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span
+                            class="material-symbols-outlined text-[40px] text-green-600 dark:text-green-400">check_circle</span>
+                    </div>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-900 dark:text-white mb-3">Payment Successful!</h1>
+                <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-8">
+                    Thank you for your purchase. A confirmation email has been sent to your inbox for the <strong
+                        class="text-gray-800 dark:text-gray-200">Premium Stickers Pack</strong>.
+                </p>
+                <div
+                    class="w-full bg-gray-50 dark:bg-gray-800/50 rounded-lg p-4 mb-8 border border-gray-100 dark:border-gray-700">
+                    <div class="flex justify-between items-center mb-2.5">
+                        <span
+                            class="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wide font-medium">Amount
+                            Paid</span>
+                        <span class="text-sm font-bold text-gray-900 dark:text-white">$20.00</span>
+                    </div>
+                    <div class="h-px w-full bg-gray-200 dark:bg-gray-700 mb-2.5"></div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wide font-medium">Ref
+                            Number</span>
+                        <span class="text-xs font-mono text-gray-600 dark:text-gray-300">#ORD-7782-TEST</span>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-3 w-full">
+                    <a class="w-full flex items-center justify-center h-11 rounded-lg bg-primary hover:bg-blue-600 text-white font-semibold transition-all shadow-md hover:shadow-lg active:scale-[0.98]"
+                        href="#">
+                        Return to Home
+                    </a>
+                    <a class="w-full flex items-center justify-center h-11 rounded-lg bg-transparent border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium transition-colors"
+                        href="#">
+                        View Order Details
+                    </a>
+                </div>
+            </div>
+            <div class="mt-6 text-center">
+                <p class="text-gray-400 dark:text-gray-500 text-xs">
+                    Need help? <a class="text-primary hover:underline" href="#">Contact Support</a>
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer
+        class="w-full py-8 text-center border-t border-[#e7ebf3] dark:border-gray-800 bg-white dark:bg-[#151c2b] mt-auto">
+        <div class="flex flex-col gap-4 px-5">
+            <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
+                <a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                    href="#">Support</a>
+            </div>
+            <p class="text-gray-400 dark:text-gray-600 text-sm">© 2023 DevShop Test Inc.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
